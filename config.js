@@ -1,5 +1,5 @@
 const config = {
-    localStoragePrefix: "bandori",
-    title: "Bang Dream! Sorter",
-    description: "Party rank sorter for your custom list of songs."
-};
+       localStoragePrefix: "detective-conan-op-sorter",
+       title: "Detective Conan Opening Sorter",
+       description: "Sorter for all Detective Conan Openings"
+   };
